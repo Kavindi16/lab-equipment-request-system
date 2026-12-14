@@ -12,6 +12,17 @@ Users can browse laboratory equipment, check availability, view equipment detail
 
 The application currently uses fictional sample data for development and testing.
 
+## Application Screenshots
+
+### Inventory Dashboard
+![Inventory Dashboard](screenshots/inventory_dashboard.png)
+
+### Equipment Details
+![Equipment Details](screenshots/equipment_details.png)
+
+### Equipment Request
+![Equipment Request](screenshots/request_form.png)
+
 ## Technologies Used
 
 - Microsoft Power Apps (Canvas App)
